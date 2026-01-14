@@ -1,0 +1,46 @@
+body{
+    text-align: center;
+    background-color: #443C68;
+    color: white;
+}
+.head{
+    height: 150px;
+    width: 900px;
+    background-color: #393053;
+    border: 10px solid white;
+    margin-left: 200px;
+}
+.btn{
+    height: 200px;
+    width: 200px;
+    border-radius: 30%;
+    border: 10px solid rgb(255, 255, 255);
+    margin: 2.5rem;
+}
+.btn-container{
+    height: 550px;
+    width: 550px;
+    background-color: #18122B;
+    margin-left: 370px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.yellow{
+    background-color: rgb(255, 255, 23);
+}
+.red{
+    background-color: rgb(255, 33, 33);
+}
+.green{
+    background-color: rgb(0, 255, 0);
+}
+.purple{
+    background-color: rgb(170, 4, 170);
+}
+.flash{
+    background-color: white;
+}
+.user{
+    background-color: chartreuse;
+}
