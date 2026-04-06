@@ -64,6 +64,13 @@ body {
     box-shadow: 0 0 20px rgba(255,255,255,0.4);
 }
 
+@media (hover: hover) {
+    .btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(255,255,255,0.4);
+    }
+}
+
 .red {
     background: #ff3b3b;
 }

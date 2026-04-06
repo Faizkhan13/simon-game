@@ -5,13 +5,17 @@ let btns = [ "red","yellow","green","purple", ];
 let started = false;
 let level = 0;
 let h2 = document.querySelector("h2");
-document.addEventListener("keypress", function(){
+
+function startGame(){
     if(started == false){
         console.log("game started");
         started = true;
         levelUp();
     }
-});
+}
+
+document.addEventListener("keypress", startGame);
+document.addEventListener("touchstart", startGame);
 function gameFlash(btn) {
     btn.classList.add("flash");
     setTimeout(() => {
@@ -68,6 +72,7 @@ function btnPress(){
 let allbtns = document.querySelectorAll(".btn");
 for(btn of allbtns){
     btn.addEventListener("click",btnPress);
+    btn.addEventListener("touchstart",btnPress);
 }
 function reset(){
     started = false;
